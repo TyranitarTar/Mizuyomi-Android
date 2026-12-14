@@ -2,9 +2,9 @@
 
 This repository distributes the AnimeKai (English), AnimePahe (English), and Anime-Sama (French, VF and VOSTFR) extensions for Android.
 
-## Update to 14.4
+## Update to 14.5
 
-Refresh **Browse → Extensions** in Aniyomi and update AnimeKai (Mizuyomi), AnimePahe (Mizuyomi) and Anime-Sama (Mizuyomi) in place. All three keep their original source IDs and signing certificate.
+Refresh **Browse → Extensions** in Aniyomi and update Anime-Sama and AnimeKai in place. Anime-Sama now connects to anime-sama.tv. AnimeKai checks up to four mirrors at once and reuses recent episode lists. AnimePahe stays on 14.4.
 
 ## Playback
 
